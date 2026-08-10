@@ -1,0 +1,52 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+leads-*.json
+backend/leads-*.json
+
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+uploads/
+backend/*.db
+backend/*.log
+
+# Node / Next.js
+managerai/node_modules/
+managerai/.next/
+managerai/out/
+managerai/build/
+managerai/.turbo/
+managerai/.vercel/
+managerai/.git-local-history/
+managerai/*.tsbuildinfo
+managerai/next-env.d.ts
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Docker/runtime
+docker-compose.override.yml

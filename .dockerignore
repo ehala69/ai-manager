@@ -1,0 +1,17 @@
+.git
+.pytest_cache
+**/__pycache__
+**/*.pyc
+**/*.log
+**/*.db
+**/.env
+**/.env.*
+!**/.env.example
+**/venv
+**/node_modules
+**/.next
+**/out
+**/build
+**/leads-*.json
+**/*service-account*.json
+**/*credentials*.json

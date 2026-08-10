@@ -1,0 +1,13 @@
+venv
+__pycache__
+**/__pycache__
+*.pyc
+*.log
+*.db
+.env
+.env.*
+!.env.example
+leads-*.json
+*service-account*.json
+*credentials*.json
+.pytest_cache
